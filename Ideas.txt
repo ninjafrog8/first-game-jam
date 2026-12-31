@@ -1,0 +1,48 @@
+
+Setting: 		Topdown game set in a laboratory
+Objective:		Escape each room
+Character: 		Purple blob
+Must have:
+	Different coloured blobs
+	Blob clones once when one dies
+	Mutates into different blob depending on cause of death
+	Laser: kills all blobs but is blocked by dead blob
+		
+Should have:
+	Fire: 
+		-Give blob trail of fire
+			-Plant wall only destructable with fire
+			-Only mutated red blobs can withstand trail
+		-Melt blob instantly , mutate clone into red blob, immune to fire
+		-Mutate into multiple clones
+		-Blue fire:
+			Kill all blobs instantly
+	Laser light can turn on button, activating contraptions
+		Light indicator:
+			ON = enegery recieved
+			OFF = not recieving energy
+			FLASHING= insufficient laser energy
+			-Colour of light indicator matches contraption
+	Pistons (spiked?)
+		-Stretch blob once retracted
+		-Crush blob
+	Arrow: Kill blob, pushing blob into wall
+		-Chemical covered arrow, cloning blob
+	Retracting Spike:
+		Kill blob
+	Chemical Bottle/Green blob: extreme mutatabilty, blob clones multiple times
+
+Could have:
+	-Consumable Spying Glass/Consumable Glass: magnifiy laser strength
+	-Consumable mirror: redirect laser
+	-Consumable glue/yellow or white blob: stick nearby boxes together
+	-Multiple blobs at the start, puzzles easier to make
+	-Saw: Splits blob into seperate blobs:
+	-Consumable Water: Clones blob 
+	-Slippery ice
+		-Blob will continue moving in the same direction once touched
+		-Ice spikes, frostbite, frozen water or snow kills you
+			-Mutates blob into ice/blue blob
+		-Ice/Blue blobs can move on ice 
+		-Wind that can push you 
+		
